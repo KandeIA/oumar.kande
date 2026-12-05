@@ -85,24 +85,20 @@
   .hero .role { font-size: 20px; font-weight: 700; color: var(--slate); margin-top: 10px; font-family: Montserrat, sans-serif; }
   .hero p.pitch { font-size: 17px; color: var(--muted); margin-top: 18px; max-width: 600px; }
   .hero .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-  .photo-box { position: relative; margin: 0 16px 16px 0; }
-  .photo-box::before {
-    content: "";
-    position: absolute;
-    inset: 16px -16px -16px 16px;
+  .photo-box {
+    padding: 8px;
+    background: #fff;
     border: 3px solid var(--navy);
-    border-radius: 12px;
+    border-radius: 14px;
+    box-shadow: 0 12px 32px rgba(7, 27, 43, 0.22);
   }
   .photo {
-    position: relative;
     display: block;
     width: 100%;
     aspect-ratio: 3 / 4;
     object-fit: cover;
     object-position: center 15%;
-    border: 8px solid #fff;
-    border-radius: 12px;
-    box-shadow: 0 12px 32px rgba(7, 27, 43, 0.22);
+    border-radius: 8px;
   }
   .figures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 48px; }
   .figure { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; }
@@ -136,19 +132,16 @@
   .fold-head .toggle { display: none; }
   .js .fold-head .toggle {
     margin-left: auto;
+    flex-shrink: 0;
     display: inline-flex;
     align-items: center;
-    gap: 10px;
-    font-family: Montserrat, sans-serif;
-    font-size: 13px;
-    font-weight: 700;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
     color: var(--navy);
     border: 2px solid var(--navy);
-    border-radius: 20px;
-    padding: 6px 14px;
-    white-space: nowrap;
+    border-radius: 50%;
   }
-  .fold-head .toggle::before { content: "Développer"; }
   .fold-head .toggle::after {
     content: "";
     width: 7px;
@@ -158,7 +151,6 @@
     transform: translateY(-2px) rotate(45deg);
     transition: transform 0.2s;
   }
-  section.fold.open .fold-head .toggle::before { content: "Réduire"; }
   section.fold.open .fold-head .toggle::after { transform: translateY(2px) rotate(-135deg); }
   .fold-head button:hover .toggle { background: var(--navy); color: var(--light); }
   .fold-head button:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }
