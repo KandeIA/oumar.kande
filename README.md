@@ -22,7 +22,69 @@ En parallèle, j'accompagne en freelance le suivi des données de vaccination du
 
 ---
 
-## 🛠️ Stack Technique
+## 🎓 Formation
+
+| Diplôme | Établissement | Année |
+|---|---|---|
+| 🎓 Master 2 Sciences des Données et Applications — Ingénierie des données & IA *(mémoire en cours)* | Université Iba Der Thiam de Thiès | 2023–2024 |
+| 🎓 Licence Sciences et Technologies, spécialité Informatique — Mention Assez Bien | Université Assane Séck de Ziguinchor | 2021–2022 |
+| 🏫 Baccalauréat S2 Sciences Expérimentales | Lycée Dabo Kolda | 2018–2019 |
+
+---
+
+## 📜 Certifications
+
+- 🏅 **Certificat Intelligence Artificielle** — Mastercard Foundation, FORCE N & Université Numérique Cheikh Hamidou Kane *(Oct. 2023 – Fév. 2024)*
+
+---
+
+## 💼 Expériences
+
+### 💉 Consultant Data (freelance) — Centre de santé de Kandia, Vélingara (Kolda)
+`Novembre 2026 – Aujourd'hui`
+
+Suivi des données de vaccination pour l'ICP :
+
+- 📋 Conception des formulaires de collecte sur **KoboToolbox**
+- 🗂️ Centralisation des données
+- 📊 Production des rapports de suivi
+
+---
+
+### 🏢 Data Analyst & Scripting — IPSOS Sénégal
+`Octobre 2024 – Aujourd'hui`
+
+- 🔧 **Scripting** de questionnaires d'enquêtes (IBM Dimensions, iField / OSM)
+- 📡 Suivi opérationnel des études terrain : quotas et contrôle qualité des interviews
+- 📶 Études de qualité de service (QoS) télécom et visites mystères
+- 📊 Traitement et analyse des données collectées (Python, SPSS, Power Query)
+- 📈 Tableaux de bord **Power BI** de suivi des études
+- 🤖 Développement de modèles **statistiques & Machine Learning**
+- ⚙️ Automatisation des rapports d'études
+
+---
+
+### 🏥 Stage Data Camp — UFR Santé, Université Iba Der Thiam de Thiès
+`Avril 2024 – Juin 2024`
+
+Développement d'une **plateforme de collecte de données médicales** :
+
+- Modélisation des données avec **MySQL**
+- Back-end avec **Django**
+- Gestion des données avec **PostgreSQL**
+- Interface utilisateur avec **React.js**
+- Coordination d'équipe via **Trello**, **Slack** et **GitHub**
+
+---
+
+### 🚗 Projet de Fin d'Études — Université Assane Séck de Ziguinchor
+`Octobre 2021 – Février 2023`
+
+Développement en équipe d'une **plateforme de commercialisation** pour un fabricant de véhicules.
+
+---
+
+## 🛠️ Expertise
 
 ### 📊 Analyse & Machine Learning
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -54,66 +116,6 @@ En parallèle, j'accompagne en freelance le suivi des données de vaccination du
 
 ---
 
-## 💼 Expériences
-
-### 💉 Consultant Data (freelance) — Centre de santé de Kandia, Vélingara (Kolda)
-`Novembre 2026 – Aujourd'hui`
-
-Suivi des données de vaccination pour l'ICP :
-
-- 📋 Conception des formulaires de collecte sur **KoboToolbox**
-- 🗂️ Centralisation des données
-- 📊 Production des rapports de suivi
-
----
-
-### 🏢 Data Analyst & Scripting — IPSOS Sénégal
-`Octobre 2024 – Aujourd'hui`
-
-- 🔧 **Scripting** de questionnaires d'enquêtes
-- 📡 Suivi opérationnel des études terrain
-- 📊 Traitement et analyse des données collectées
-- 🤖 Développement de modèles **statistiques & Machine Learning**
-- ⚙️ Automatisation des rapports d'études
-
----
-
-### 🏥 Stage Data Camp — UFR Santé, Université Iba Der Thiam de Thiès
-`Avril 2024 – Juin 2024`
-
-Développement d'une **plateforme de collecte de données médicales** :
-
-- Modélisation des données avec **MySQL**
-- Back-end avec **Django**
-- Gestion des données avec **PostgreSQL**
-- Interface utilisateur avec **React.js**
-- Coordination d'équipe via **Trello**, **Slack** et **GitHub**
-
----
-
-### 🚗 Projet de Fin d'Études — Université Assane Séck de Ziguinchor
-`Octobre 2021 – Février 2023`
-
-Développement en équipe d'une **plateforme de commercialisation** pour un fabricant de véhicules.
-
----
-
-## 🎓 Formation
-
-| Diplôme | Établissement | Année |
-|---|---|---|
-| 🎓 Master 2 Sciences des Données & IA *(mémoire en cours)* | Université Iba Der Thiam de Thiès | 2023–2024 |
-| 🎓 Licence Informatique — Mention Assez Bien | Université Assane Séck de Ziguinchor | 2021–2022 |
-| 🏫 Baccalauréat S2 Sciences Expérimentales | Lycée Dabo Kolda | 2018–2019 |
-
----
-
-## 📜 Certifications
-
-- 🏅 **Certificat Intelligence Artificielle** — Mastercard Foundation, FORCE N & Université Numérique Cheikh Hamidou Kane *(Oct. 2023 – Fév. 2024)*
-
----
-
 ## 🌍 Langues
 
 | Langue | Niveau |
@@ -122,6 +124,12 @@ Développement en équipe d'une **plateforme de commercialisation** pour un fabr
 | 🇬🇧 Anglais | Intermédiaire |
 | 🇸🇳 Wolof | Avancé |
 | Peulh | Avancé |
+
+---
+
+## 🎮 Loisirs
+
+Sport · Films et séries · Jeux vidéo
 
 ---
 
@@ -143,7 +151,9 @@ oumar = {
 
 - 📧 **Email perso :** [o.kande1976@gmail.com](mailto:o.kande1976@gmail.com)
 - 💻 **LinkedIn :** [linkedin.com/in/oumar-kandé](https://www.linkedin.com/in/oumar-kandé-0a7879287)
+- 🌐 **Portfolio :** [kandeia.github.io/oumar.kande](https://kandeia.github.io/oumar.kande/)
 - 📍 **Localisation :** Dakar, Sénégal
+- 🚗 **Permis B**
 
 ---
 
