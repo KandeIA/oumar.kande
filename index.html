@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
+<script>document.documentElement.classList.add('js');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Oumar Kandé — Portfolio · Data Analyst &amp; Suivi-Évaluation</title>
 <meta name="description" content="Portfolio d'Oumar Kandé, Data Analyst chez Ipsos Sénégal : collecte, contrôle qualité et analyse de données, reporting automatisé, tableaux de bord, suivi-évaluation.">
@@ -84,12 +85,23 @@
   .hero .role { font-size: 20px; font-weight: 700; color: var(--slate); margin-top: 10px; font-family: Montserrat, sans-serif; }
   .hero p.pitch { font-size: 17px; color: var(--muted); margin-top: 18px; max-width: 600px; }
   .hero .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .photo-box { position: relative; margin: 0 16px 16px 0; }
+  .photo-box::before {
+    content: "";
+    position: absolute;
+    inset: 16px -16px -16px 16px;
+    border: 3px solid var(--navy);
+    border-radius: 12px;
+  }
   .photo {
+    position: relative;
+    display: block;
     width: 100%;
     aspect-ratio: 3 / 4;
     object-fit: cover;
     object-position: center 15%;
-    border-radius: 10px;
+    border: 8px solid #fff;
+    border-radius: 12px;
     box-shadow: 0 12px 32px rgba(7, 27, 43, 0.22);
   }
   .figures { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 48px; }
@@ -98,11 +110,59 @@
   .figure span { font-size: 14px; color: var(--muted); }
 
   /* ---------- Sections ---------- */
-  section.block { padding: 64px 0; }
+  section.block { padding: 0; border-bottom: 1px solid var(--line); }
   section.block.alt { background: var(--soft); }
   .block h2 { font-size: 28px; font-weight: 800; color: var(--ink); }
   .block h2 + .lead { color: var(--muted); margin-top: 6px; max-width: 680px; }
-  .block .content { margin-top: 32px; }
+  .block .content { margin-top: 4px; padding-bottom: 56px; }
+
+  /* Sections à développer / réduire */
+  .fold-head { margin: 0; }
+  .fold-head button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 28px 0;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+    color: inherit;
+    text-align: left;
+  }
+  .fold-head .ttl { font-family: Montserrat, sans-serif; font-size: 28px; font-weight: 800; color: var(--ink); }
+  .fold-head .meta { font-size: 14px; font-weight: 600; color: var(--muted); }
+  .fold-head .toggle { display: none; }
+  .js .fold-head .toggle {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: Montserrat, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy);
+    border: 2px solid var(--navy);
+    border-radius: 20px;
+    padding: 6px 14px;
+    white-space: nowrap;
+  }
+  .fold-head .toggle::before { content: "Développer"; }
+  .fold-head .toggle::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-2px) rotate(45deg);
+    transition: transform 0.2s;
+  }
+  section.fold.open .fold-head .toggle::before { content: "Réduire"; }
+  section.fold.open .fold-head .toggle::after { transform: translateY(2px) rotate(-135deg); }
+  .fold-head button:hover .toggle { background: var(--navy); color: var(--light); }
+  .fold-head button:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }
+  .js section.fold:not(.open) .content { display: none; }
 
   /* À propos */
   .about { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; }
@@ -208,7 +268,11 @@
     .timeline { padding-left: 20px; }
     .exp { padding: 18px; }
     .exp::before { left: -29px; }
-    section.block, .contact { padding: 48px 0; }
+    .contact { padding: 48px 0; }
+    .fold-head button { padding: 22px 0; }
+    .fold-head .ttl { font-size: 22px; }
+    .fold-head .meta { display: none; }
+    .block .content { padding-bottom: 40px; }
   }
 </style>
 </head>
@@ -263,9 +327,9 @@
 </header>
 
 <!-- ================= À PROPOS ================= -->
-<section class="block" id="apropos">
+<section class="block fold open" id="apropos">
   <div class="wrap">
-    <h2>À propos</h2>
+    <h2 class="fold-head"><button type="button" aria-expanded="true"><span class="ttl">À propos</span><span class="meta">Profil et objectif</span><span class="toggle"></span></button></h2>
     <div class="content about">
       <div>
         <p>
@@ -290,9 +354,9 @@
 </section>
 
 <!-- ================= EXPÉRIENCES ================= -->
-<section class="block alt" id="experiences">
+<section class="block alt fold" id="experiences">
   <div class="wrap">
-    <h2>Expériences</h2>
+    <h2 class="fold-head"><button type="button" aria-expanded="false"><span class="ttl">Expériences</span><span class="meta">Kandia · Ipsos Sénégal · Data Camp</span><span class="toggle"></span></button></h2>
     <div class="content timeline">
 
       <article class="exp">
@@ -358,10 +422,9 @@
 </section>
 
 <!-- ================= RÉALISATIONS ================= -->
-<section class="block" id="realisations">
+<section class="block fold" id="realisations">
   <div class="wrap">
-    <h2>Réalisations</h2>
-    <p class="lead">Quelques travaux menés en entreprise et en mission.</p>
+    <h2 class="fold-head"><button type="button" aria-expanded="false"><span class="ttl">Réalisations</span><span class="meta">6 travaux en entreprise et en mission</span><span class="toggle"></span></button></h2>
     <div class="content cards">
 
       <article class="card">
@@ -411,9 +474,9 @@
 </section>
 
 <!-- ================= COMPÉTENCES ================= -->
-<section class="block alt" id="competences">
+<section class="block alt fold" id="competences">
   <div class="wrap">
-    <h2>Compétences</h2>
+    <h2 class="fold-head"><button type="button" aria-expanded="false"><span class="ttl">Compétences</span><span class="meta">Données, outils, savoir-être, langues</span><span class="toggle"></span></button></h2>
     <div class="content skills">
       <div class="skill">
         <h3>Données et suivi-évaluation</h3>
@@ -455,9 +518,9 @@
 </section>
 
 <!-- ================= FORMATION ================= -->
-<section class="block" id="formation">
+<section class="block fold" id="formation">
   <div class="wrap">
-    <h2>Formation</h2>
+    <h2 class="fold-head"><button type="button" aria-expanded="false"><span class="ttl">Formation</span><span class="meta">Master 2 · Licence · Certificat IA</span><span class="toggle"></span></button></h2>
     <div class="content edu">
       <article class="card">
         <span class="ctx">Université Iba Der Thiam – Thiès</span>
@@ -503,5 +566,40 @@
 
 <footer>© 2026 Oumar Kandé · Dakar, Sénégal</footer>
 
+<script>
+  (function () {
+    var folds = document.querySelectorAll('section.fold');
+    function setOpen(sec, open) {
+      sec.classList.toggle('open', open);
+      var b = sec.querySelector('.fold-head button');
+      if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    folds.forEach(function (sec) {
+      sec.querySelector('.fold-head button').addEventListener('click', function () {
+        setOpen(sec, !sec.classList.contains('open'));
+      });
+    });
+    function goTo(id) {
+      var sec = document.getElementById(id);
+      if (!sec) return false;
+      if (sec.classList.contains('fold')) setOpen(sec, true);
+      sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return true;
+    }
+    document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        var id = a.getAttribute('href').slice(1);
+        if (id && goTo(id)) {
+          e.preventDefault();
+          history.replaceState(null, '', '#' + id);
+        }
+      });
+    });
+    if (location.hash) goTo(location.hash.slice(1));
+    window.addEventListener('beforeprint', function () {
+      folds.forEach(function (s) { setOpen(s, true); });
+    });
+  })();
+</script>
 </body>
 </html>
