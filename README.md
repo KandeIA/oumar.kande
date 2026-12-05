@@ -16,6 +16,8 @@
 
 Je suis un **Data Analyst Junior** basé à Dakar, passionné par la data et l'intelligence artificielle. Actuellement en **Master 2 Sciences des Données et IA** (Ingénierie des données), je combine une solide formation académique à une expérience concrète en entreprise chez **IPSOS Sénégal**, où je transforme des données brutes en insights actionnables.
 
+En parallèle, j'accompagne en freelance le suivi des données de vaccination du centre de santé de Kandia (Vélingara, Kolda), et je m'oriente vers le **suivi-évaluation des programmes de santé publique**.
+
 > *"Chaque dataset raconte une histoire. Mon job, c'est de la faire parler."*
 
 ---
@@ -54,8 +56,19 @@ Je suis un **Data Analyst Junior** basé à Dakar, passionné par la data et l'i
 
 ## 💼 Expériences
 
+### 💉 Consultant Data (freelance) — Centre de santé de Kandia, Vélingara (Kolda)
+`Novembre 2026 – Aujourd'hui`
+
+Suivi des données de vaccination pour l'ICP :
+
+- 📋 Conception des formulaires de collecte sur **KoboToolbox**
+- 🗂️ Centralisation des données
+- 📊 Production des rapports de suivi
+
+---
+
 ### 🏢 Data Analyst & Scripting — IPSOS Sénégal
-`Octobre 2024 – Octobre 2025`
+`Octobre 2024 – Aujourd'hui`
 
 - 🔧 **Scripting** de questionnaires d'enquêtes
 - 📡 Suivi opérationnel des études terrain
@@ -89,7 +102,7 @@ Développement en équipe d'une **plateforme de commercialisation** pour un fabr
 
 | Diplôme | Établissement | Année |
 |---|---|---|
-| 🎓 Master 2 Sciences des Données & IA *(en cours)* | Université Iba Der Thiam de Thiès | 2023–2024 |
+| 🎓 Master 2 Sciences des Données & IA *(mémoire en cours)* | Université Iba Der Thiam de Thiès | 2023–2024 |
 | 🎓 Licence Informatique — Mention Assez Bien | Université Assane Séck de Ziguinchor | 2021–2022 |
 | 🏫 Baccalauréat S2 Sciences Expérimentales | Lycée Dabo Kolda | 2018–2019 |
 
@@ -117,7 +130,7 @@ Développement en équipe d'une **plateforme de commercialisation** pour un fabr
 ```python
 oumar = {
     "rôle"       : "Data Analyst Junior @ IPSOS Sénégal",
-    "formation"  : "Master 2 Data Science & IA (en cours)",
+    "formation"  : "Master 2 Data Science & IA (mémoire en cours)",
     "focus"      : ["Analyse de données", "Machine Learning", "Automatisation"],
     "outils"     : ["Python", "R", "Power BI", "SQL", "SPSS"],
     "objectif"   : "Transformer la data en décisions éclairées 🚀"
@@ -129,7 +142,6 @@ oumar = {
 ## 📬 Me contacter
 
 - 📧 **Email perso :** [o.kande1976@gmail.com](mailto:o.kande1976@gmail.com)
-- 💼 **Email pro :** [Oumar.Kande@ipsos.com](mailto:Oumar.Kande@ipsos.com)
 - 💻 **LinkedIn :** [linkedin.com/in/oumar-kandé](https://www.linkedin.com/in/oumar-kandé-0a7879287)
 - 📍 **Localisation :** Dakar, Sénégal
 
@@ -139,5 +151,4 @@ oumar = {
 
 *⭐ N'hésite pas à explorer mes projets et à laisser une étoile si quelque chose t'inspire !*
 
-</div># oumar.kande
-Porte folio Data analyste
+</div>
